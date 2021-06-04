@@ -17,6 +17,7 @@
 | Changing the world through digital experiences.|
 
 ## JS & CSS
+3. Speed is king. If it's not fast, don't do it.
 4. Avoid chaining modules. Almost everything should be scripts.js -> module.js
 5. Content that will most likely load above the fold should be either put in the main styles.css or should be pre-loaded.
 6. Content that will be on every page (columns, typography) should be put in the main styles.css.
