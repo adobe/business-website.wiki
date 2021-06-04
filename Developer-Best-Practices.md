@@ -3,7 +3,7 @@
 2. Keep the content simple and obvious. Don't over think too many table cells.
 3. Content structure should be flat. Think in terms of big blocks (Marquee, Z-Pattern, Media Block, etc.). Don't get ultra modular like Dexter.
 
-### Handling variations
+### Variations
 | Marquee        |
 | :---           |
 | Changing the world through digital experiences.|
