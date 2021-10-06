@@ -16,6 +16,16 @@
 | :---                      |
 | Changing the world through digital experiences.|
 
+### Other Patterns
+#### Creating sections (div wrapping content)
+You can use `---` in Word or a horizontal rule in Google Docs.
+
+#### Buttons
+* Italic -> Secondary Button
+* Bold -> CTA Button
+* Strikethrough -> Negative / Destructive Button
+* Underline -> Primary Button
+
 ## JS & CSS
 1. Speed is king. If it's not fast, don't do it.
 1. Avoid chaining modules. Almost everything should be scripts.js -> module.js
