@@ -3,7 +3,7 @@
 1. Keep the content simple and obvious. Don't over think too many table cells.
 1. Content structure should be flat. Think in terms of big blocks (Marquee, Z-Pattern, Media Block, etc.). Don't get ultra modular like Dexter.
 
-### Variations
+### Blocks
 | Marquee        |
 | :---           |
 | Changing the world through digital experiences.|
@@ -16,11 +16,10 @@
 | :---                      |
 | Changing the world through digital experiences.|
 
-### Other Patterns
-#### Creating sections (div wrapping content)
+### Sections
 You can use `---` in Word or a horizontal rule in Google Docs.
 
-#### Buttons
+### Buttons
 * Italic -> Secondary Button
 * Bold -> CTA Button
 * Strikethrough -> Negative / Destructive Button
