@@ -3,7 +3,13 @@
 1. Keep the content simple and obvious. Don't over think too many table cells.
 1. Content structure should be flat. Think in terms of big blocks (Marquee, Z-Pattern, Media Block, etc.). Don't get ultra modular like Dexter.
 
+### Sections
+Sections allow you to wrap content in a div without any classes.
+You can use `---` in Word or a horizontal rule in Google Docs.
+
 ### Blocks
+Blocks allow you to organize content within a div that has a class. Helpful for specific styling.
+
 | Marquee        |
 | :---           |
 | Changing the world through digital experiences.|
@@ -15,9 +21,6 @@
 | Marquee (Small, Contained)|
 | :---                      |
 | Changing the world through digital experiences.|
-
-### Sections
-You can use `---` in Word or a horizontal rule in Google Docs.
 
 ### Buttons
 * Italic -> Secondary Button
